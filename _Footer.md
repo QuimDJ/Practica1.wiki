@@ -1,0 +1,1 @@
+![](https://github.com/QuimDJ/Practica1/blob/Dev/base_portada/footer.jpg)
