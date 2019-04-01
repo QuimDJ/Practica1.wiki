@@ -1,6 +1,6 @@
 # Practica1
 
-## Webscraping - Liga de Fútbol.
+## Webscraping - Liga de Fútbol Temporada 2018-2019.
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
 ## [Fitxers font en python](https://github.com/QuimDJ/Practica1) https://github.com/QuimDJ/Practica1
