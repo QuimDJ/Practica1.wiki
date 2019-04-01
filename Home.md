@@ -3,21 +3,23 @@
 ## Webscraping - Liga de Fútbol.
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
-### WebScraping1.py
-<html>
-<body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)"> 
+## Fitxers font en python:
+
+### Q_WebScraping1.py
 <p>
 Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Temporada 2018-2019.
 Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de continguts:
 <ol>
-<li> jugadors.csv</li>
+<li> Jugadors.csv</li>
 <p>
   Conté les dades alfanumèriques:
-    'idDB':  codi assignat al jugador en la base de dades.
-     'Nom':  nom del jugador.
-   'Equip':  equip en el que juga.
-  'Funcio':  funció al camp, posició de joc.
-    'Dorsal':  número que porta a la samarreta.
+ <ul>
+  <li>'idDB':  codi assignat al jugador en la base de dades.</li>
+  <li>'Nom':  nom del jugador.</li>
+  <li>'Equip':  equip en el que juga.</li>
+  <li>'Funcio':  funció al camp, posició de joc.</li>
+    <li>'Dorsal':  número que porta a la samarreta.</li>
+ </ul>
 </p>  
 <li> fotos.pickle</li>
 <p>
@@ -27,11 +29,13 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
 </ol>
 </p>
 
-### WebScraping2.py
+### Q_WebScraping2.py
 <p>
 Obté les dades de les estadístiques dels 100 millors jugadors de la lliga.
 <ol>
-  <li> Estadístiques.csv </li>
+
+  <li> Estadístiques_jugadors.csv </li>
+
 <p>
 Els atributs inclosos en les estadístiques son:
 
@@ -63,5 +67,27 @@ Els atributs inclosos en les estadístiques son:
 </p>
 </ol>
 </p>
-</body>
-</html>
+
+### Visualitza_Jugadors.py
+
+<p>
+  Utilitza la funció 'jugadors_equips' per llegir el fitxer 'Fotos.pickle' que conté, en format binari, les imatges de cada jugador.
+  Ex:
+        jugadors_equips(['Betis','Eibar'])  
+ <ol>
+  <li>Carregaria totes les imatges en un diccionari.</li>
+  <li>Mostraria les imatges dels jugadors del Betis i de l'Eibar.</li>
+  <li>Si li passem una llista buida, crea el diccionari i no mostra res en la sortida de l'intrepret de python.</li>
+  <li>Si li passem la següent llista imprimiria totes les fotografies dels jugadors de la lliga.</li>
+  <br>
+  <p>
+   equips_marca=["alaves","athletic","atletico","barcelona","betis","celta","eibar","espanyol","getafe","girona","huesca",
+   "leganes","levante","rayo","real-madrid","real-sociedad","sevilla","valencia","valladolid","villarreal"]
+  </p>
+  </ol>
+</p>
+
+### Llegir_CSV.py
+<p>
+  Exemple d'ús de com carregar les dades resultants del webscraping en dues variables de Python, per iniciar els processos d'anàlisi.</p>
+
