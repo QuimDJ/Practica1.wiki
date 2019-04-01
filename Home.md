@@ -13,7 +13,8 @@
 Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Temporada 2018-2019.
 Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de continguts:
 <ol>
-<li> Jugadors.csv</li>
+<li> **Jugadors.csv**</li>
+***
 </ol>
 <p>
   Conté les dades alfanumèriques:
@@ -26,9 +27,7 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
  </ul>
 </p>
 <ol start=2> 
-***
-<li> fotos.pickle</li>
-***
+<li> **fotos.pickle**</li>
 </ol>
 <p>
     Conté en format binari les fotografies de tots els 595 jugadors inscrits. En el cas de no disposar de fotografia se li assigna una   imatge per defecte de color fosc, i per cada fotografia les dades alfanumèriques identificatives en format:
