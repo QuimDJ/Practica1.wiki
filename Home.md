@@ -21,15 +21,14 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
   <li>'Nom':  nom del jugador.</li>
   <li>'Equip':  equip en el que juga.</li>
   <li>'Funcio':  funció al camp, posició de joc.</li>
-    <li>'Dorsal':  número que porta a la samarreta.</li>
- </ul>
+  <li>'Dorsal':  número que porta a la samarreta.</li>
 </p>  
 <li> fotos.pickle</li>
 <p>
     Conté en format binari les fotografies de tots els 595 jugadors inscrits. En el cas de no disposar de fotografia se li assigna una   imatge per defecte de color fosc, i per cada fotografia les dades alfanumèriques identificatives en format:
   nomEquip_dorsal_nomJugador
 </p>
-</ol>
+</ul>
 </p>
 
 ### Q_WebScraping2.py
