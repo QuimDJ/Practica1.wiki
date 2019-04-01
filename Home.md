@@ -1,6 +1,6 @@
-# Practica1  <_Webscraping_>
+# Practica1  __Webscraping__
 
-## LLiga de Fútbol 1ª Divisió - Temporada 2018-2019
+## LLiga de Futbol 1ª Divisió - Temporada 2018-2019
 ***
 ### _Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
 ***
