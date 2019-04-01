@@ -14,6 +14,7 @@ Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Tempo
 Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de continguts:
 <ol>
 <li> Jugadors.csv</li>
+</ol>
 <p>
   Conté les dades alfanumèriques:
  <ul>
@@ -24,7 +25,7 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
   <li>'Dorsal':  número que porta a la samarreta.</li>
  </ul>
 </p> 
- 
+<ol start=2> 
 <li> fotos.pickle</li>
 </ol>
 <p>
