@@ -73,7 +73,9 @@ Els atributs inclosos en les estadístiques son:
 </p>
 </ol>
 </p>
+
 ## Utilitats complementàries
+
 ### Visualitza_Jugadors.py
 
 <p>
