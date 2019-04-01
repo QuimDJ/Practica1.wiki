@@ -6,7 +6,6 @@
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 <html>
 <body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)"> 
-![](./base_portada/1.gif)
 <p>
 Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Temporada 2018-2019.
 Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de continguts:
