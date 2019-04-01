@@ -83,7 +83,7 @@ Els atributs inclosos en les estadístiques son:
  <ol>
   <li>Carregaria totes les imatges en un diccionari.</li>
   <li>Mostraria les imatges dels jugadors del Betis i de l'Eibar.</li>
-  <li>Si li passem una llista buida, crea el diccionari i no mostra res en la sortida de l'intrepret de python.</li>
+  <li>Si li passem una llista buida ([]), crea el diccionari i no mostra res en la sortida de l'intèrpret de python.</li>
   <li>Si li passem la següent llista imprimiria totes les fotografies dels jugadors de la lliga.</li>
   <br>
   <p>
