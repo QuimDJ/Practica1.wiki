@@ -26,12 +26,12 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
  </ul>
 </p>
 <ol start=2> 
-<li> **fotos.pickle**</li>
+<li> <b>fotos.pickle</b></li>
 </ol>
-<p>
+<span>
     Conté en format binari les fotografies de tots els 595 jugadors inscrits. En el cas de no disposar de fotografia se li assigna una   imatge per defecte de color fosc, i per cada fotografia les dades alfanumèriques identificatives en format:
   nomEquip_dorsal_nomJugador
-</p>
+</span>
 </ul>
 </p>
 
