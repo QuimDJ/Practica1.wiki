@@ -3,7 +3,7 @@
 ## Webscraping - Liga de Fútbol.
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
-## Fitxers font en python:
+## [Fitxers font en python](https://github.com/QuimDJ/Practica1)
 
 ### Q_WebScraping1.py
 <p>
