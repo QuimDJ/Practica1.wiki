@@ -3,9 +3,9 @@
 ## Webscraping - Liga de Fútbol.
 
 ### Q_WebScraping1.py
-![](         Practica1/base_portada/w3scraping.gif       )
+
 <html>
-<body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)" width=75% height=50%> 
+<body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)"> 
 ![](./base_portada/1.gif)
 <p>
 Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Temporada 2018-2019.
