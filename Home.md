@@ -14,7 +14,6 @@ Obté les plantilles de la lliga de Primera Divisió del Futbol Espanyol - Tempo
 Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de continguts:
 <ol>
 <li> **Jugadors.csv**</li>
-***
 </ol>
 <p>
   Conté les dades alfanumèriques:
