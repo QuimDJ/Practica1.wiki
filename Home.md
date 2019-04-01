@@ -22,8 +22,11 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
   <li>'Equip':  equip en el que juga.</li>
   <li>'Funcio':  funció al camp, posició de joc.</li>
   <li>'Dorsal':  número que porta a la samarreta.</li>
-</p>  
+ </ul>
+</p> 
+ 
 <li> fotos.pickle</li>
+</ol>
 <p>
     Conté en format binari les fotografies de tots els 595 jugadors inscrits. En el cas de no disposar de fotografia se li assigna una   imatge per defecte de color fosc, i per cada fotografia les dades alfanumèriques identificatives en format:
   nomEquip_dorsal_nomJugador
