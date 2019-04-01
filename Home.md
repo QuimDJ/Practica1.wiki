@@ -2,7 +2,7 @@
 
 ## Webscraping - Liga de Fútbol.
 
-### Q_WebScraping1.py
+### WebScraping1.py
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 <html>
 <body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)"> 
@@ -27,7 +27,7 @@ Les dades obtingudes queden emmatgazemades en dos fitxers segons el tipus de con
 </ol>
 </p>
 
-### Q_WebScraping2.py
+### WebScraping2.py
 <p>
 Obté les dades de les estadístiques dels 100 millors jugadors de la lliga.
 <ol>
