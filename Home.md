@@ -1,8 +1,9 @@
 # Practica1
 
-## Webscraping - Liga de Fútbol Temporada 2018-2019.
-### Juanjo Díez Moya
-### Quim de Dalmases Juanet
+## Webscraping - Liga de Fútbol Temporada 2018-2019
+***
+### _Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
+***
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
 ## [Fitxers font en python](https://github.com/QuimDJ/Practica1) https://github.com/QuimDJ/Practica1
