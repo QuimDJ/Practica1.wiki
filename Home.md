@@ -1,9 +1,9 @@
 # Practica1
 
 ## Webscraping - Liga de Fútbol.
+![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
 ### WebScraping1.py
-![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 <html>
 <body background="![Liga 2018-2019](https://github.com/QuimDJ/Practica1/base_portada/w3scraping.gif)"> 
 <p>
