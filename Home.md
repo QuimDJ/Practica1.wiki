@@ -1,9 +1,12 @@
-# Practica1:    _Webscraping_
+# Practica1:    _Webscraping_  -   FutStd-2018-2019
 
 ## LLiga de Futbol 1ª Divisió - Temporada 2018-2019
 ***
-### _Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
+
+### _Autors: Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
 ***
+Publicat sota llicència CC BY-NC-ND 4.0 License
+![](https://creativecommons.org/licenses/by-nc-nd/4.0/deeed.ca)
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
 ## [Fitxers font en python](https://github.com/QuimDJ/Practica1) https://github.com/QuimDJ/Practica1
