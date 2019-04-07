@@ -1,11 +1,12 @@
-# Practica1:    _Webscraping_  -   FutStd-2018-2019
+# FutStd-2018-2019
 
 ## “Dades i estadístiques dels equips de futbol de 1ª divisió”
 
-LLiga de Futbol 1ª Divisió - Temporada 2018-2019
+Practica1:    _Webscraping_- LLiga de Futbol 1ª Divisió - Temporada 2018-2019<br>
+Publicat sota llicència [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)<br>
+![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/lic.png)
 ***
-### _Autors: Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
-![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/lic.png)Publicat sota llicència [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
+_Autors: Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
 ***
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
@@ -75,6 +76,23 @@ Els atributs inclosos en les estadístiques son:
   
 </p>
 </ol>
+</p>
+
+### WebScraping3.py
+<p>
+Processament en paral·lel de l'adquisició de la següent informació:
+<ol>
+<li>Trofeu Pichichi</li>
+<li>Trofeu Zamora</li>
+<li>Trofeu Miguel Muñoz</li>
+</p><br>
+<p>
+El resultat del webscraping, queda organitzat en tres fitxers:
+<ul>
+<li>**pichichi_stats.csv**</li>
+<li>**zamora_stats.csv**</li>
+<li>**miguel-munoz_stats.csv**</li>
+</ul>
 </p>
 
 ## Utilitats complementàries
