@@ -89,9 +89,9 @@ Processament en paral·lel de l'adquisició de la següent informació:
 <p>
 El resultat del webscraping, queda organitzat en tres fitxers:
 <ul>
-<li>**pichichi_stats.csv**</li>
-<li>**zamora_stats.csv**</li>
-<li>**miguel-munoz_stats.csv**</li>
+<li><b>pichichi_stats.csv</b></li>
+<li><b>zamora_stats.csv</b></li>
+<li><b>miguel-munoz_stats.csv/b></li>
 </ul>
 </p>
 
