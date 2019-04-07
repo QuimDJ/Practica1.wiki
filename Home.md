@@ -5,8 +5,7 @@
 
 ### _Autors: Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
 ***
-Publicat sota llicència CC BY-NC-ND 4.0 License
-![License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
+Publicat sota llicència ![CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
 
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
