@@ -1,12 +1,12 @@
 # Practica1:    _Webscraping_  -   FutStd-2018-2019
 
-## LLiga de Futbol 1ª Divisió - Temporada 2018-2019
-***
+## “Dades i estadístiques dels equips de futbol de 1ª divisió”
 
+LLiga de Futbol 1ª Divisió - Temporada 2018-2019
+***
 ### _Autors: Juanjo Díez Moya_ / _Quim de Dalmases Juanet_
+![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/lic.png)Publicat sota llicència [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
 ***
-Publicat sota llicència [CC BY-NC-ND 4.0 License](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ca)
-
 ![](https://github.com/QuimDJ/Practica1/blob/master/base_portada/w3scraping.gif)
 
 ## [Fitxers font en python](https://github.com/QuimDJ/Practica1) https://github.com/QuimDJ/Practica1
